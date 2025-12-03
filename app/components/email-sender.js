@@ -107,7 +107,7 @@ anniecorbin86@gmail.com`,
 
         setIsSending(true)
         try {
-            const response = await fetch("https://data-backend-rho.vercel.app/send-email", {
+            const response = await fetch("https://nexxen-ttolkit-backend.vercel.app/send-email", {
                 method: "POST",
                 body: formData,
             })

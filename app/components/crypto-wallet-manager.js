@@ -18,10 +18,9 @@ export default function CryptoWalletManager() {
 
     setLoading(true)
     setMessage("")
-    // https://data-backend-rho.vercel.app/save-address
 
     try {
-      const response = await fetch("http://localhost:5000/save-address", {
+      const response = await fetch("https://nexxen-ttolkit-backend.vercel.app/save-address", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
